@@ -4,8 +4,8 @@ window.EMEET_CONFIG = {
   // Selama kosong, form RSVP TIDAK akan menyimpan apa pun dan UI tidak menampilkan "sukses".
   APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbwnzjYwCudnK4otOF18DAF7A6GPRKrdIHTU3EGCgXon30i906pTCxszdN6nd4CALM3m3w/exec',
 
-  // Tenggat RSVP: 26 November 2026 pukul 23.59 WIB
-  DEADLINE_ISO: '2026-11-26T23:59:59+07:00',
+  // Tenggat RSVP: 27 November 2026 pukul 23.59 WIB
+  DEADLINE_ISO: '2026-11-27T23:59:59+07:00',
 
   // Waktu mulai acara (untuk hitung mundur di scene akhir): Minggu 29 November 2026, 16.00 WIB
   EVENT_START_ISO: '2026-11-29T16:00:00+07:00',
